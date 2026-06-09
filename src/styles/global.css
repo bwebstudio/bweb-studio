@@ -1114,10 +1114,6 @@ button {
   object-fit: cover;
   object-position: center top;
   display: block;
-  filter: grayscale(20%) saturate(0.55) brightness(0.72);
-  transform: scale(1);
-  transition: filter 650ms var(--ease), transform 650ms var(--ease);
-  will-change: transform;
 }
 
 .tinted-image[data-fit='contain'] img {
@@ -1125,41 +1121,8 @@ button {
   background: var(--navy);
 }
 
-.tinted-image::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 78% 18%, rgba(93, 184, 255, 0.16), transparent 38%),
-    linear-gradient(135deg, rgba(2, 20, 44, 0.78), rgba(7, 28, 62, 0.42));
-  opacity: 1;
-  transition: opacity 650ms var(--ease);
-  pointer-events: none;
-  z-index: 1;
-}
-
-/* Group hover: hovering anywhere inside a .hover-group reveals every tinted
-   image inside that group together — never per-element. */
-.hover-group:hover .tinted-image img,
-.hover-group:focus-within .tinted-image img {
-  filter: grayscale(0) saturate(1.05) brightness(1);
-  transform: scale(1.025);
-}
-
-.hover-group:hover .tinted-image::after,
-.hover-group:focus-within .tinted-image::after {
-  opacity: 0;
-}
-
 .tinted-image--browser { aspect-ratio: 16 / 10; }
 .tinted-image--phone   { aspect-ratio: 9 / 19.5; }
-
-/* On touch devices, hover doesn't fire — lighten the overlay so the image
-   is still legible without interaction. */
-@media (hover: none) {
-  .tinted-image::after { opacity: 0.55; }
-  .tinted-image img { filter: grayscale(0%) saturate(0.85) brightness(0.88); }
-}
 
 /* =========================================================
    Featured Work Card (Goldenbook Go)
@@ -1320,13 +1283,15 @@ button {
   opacity: 0.55;
 }
 
-/* Phones — clean iPhone-shape clip (no fake bezel), shadow defines them
-   against the navy. aspect-ratio locks to the source screenshot. */
+/* Phones, same subtle bezel as Operia/Boutique/Editorial showcases so the
+   mobile mockups across all home cards are visually consistent. */
 .gb-phone {
   z-index: 14;
   width: 21%;
   aspect-ratio: 9 / 19.5;
-  border-radius: 30px;
+  border-radius: 22px;
+  border: 3px solid rgba(8, 10, 18, 0.95);
+  background: rgba(8, 10, 18, 0.95);
 }
 
 .gb-phone--discover {
@@ -1391,7 +1356,8 @@ button {
   .gb-phone {
     width: 34%;
     aspect-ratio: 9 / 19.5;
-    border-radius: 26px;
+    border-radius: 24px;
+    border-width: 3px;
   }
 
   .gb-phone--discover {
@@ -2063,41 +2029,10 @@ button {
   display: block;
   width: 100%;
   height: auto;
-  filter: grayscale(18%) saturate(0.58) brightness(0.78);
-  transition: filter 650ms var(--ease), transform 650ms var(--ease);
-}
-
-.op-shot::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 78% 22%, rgba(93, 184, 255, 0.14), transparent 38%),
-    linear-gradient(135deg, rgba(2, 20, 44, 0.6), rgba(2, 20, 44, 0.22));
-  opacity: 1;
-  transition: opacity 650ms var(--ease);
-}
-
-.op-shot.hover-group:hover img,
-.op-shot.hover-group:focus-within img {
-  filter: grayscale(0%) saturate(1.04) brightness(1);
-  transform: scale(1.01);
-}
-
-.op-shot.hover-group:hover::after,
-.op-shot.hover-group:focus-within::after {
-  opacity: 0;
 }
 
 .op-shot--hero {
   border-radius: 22px;
-}
-
-@media (hover: none) {
-  .op-shot::after { opacity: 0.42; }
-  .op-shot img { filter: grayscale(0%) saturate(0.92) brightness(0.92); }
 }
 
 /* Context (problem + approach) — two columns of labeled blocks. */
@@ -2181,37 +2116,6 @@ button {
   height: 100%;
   object-fit: cover;
   object-position: center top;
-  filter: grayscale(18%) saturate(0.58) brightness(0.78);
-  transition: filter 650ms var(--ease), transform 650ms var(--ease);
-}
-
-.op-phone-shot::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 78% 22%, rgba(93, 184, 255, 0.14), transparent 38%),
-    linear-gradient(135deg, rgba(2, 20, 44, 0.6), rgba(2, 20, 44, 0.22));
-  opacity: 1;
-  transition: opacity 650ms var(--ease);
-}
-
-.hover-group:hover .op-phone-shot img,
-.hover-group:focus-within .op-phone-shot img {
-  filter: grayscale(0%) saturate(1.04) brightness(1);
-  transform: scale(1.01);
-}
-
-.hover-group:hover .op-phone-shot::after,
-.hover-group:focus-within .op-phone-shot::after {
-  opacity: 0;
-}
-
-@media (hover: none) {
-  .op-phone-shot::after { opacity: 0.42; }
-  .op-phone-shot img { filter: grayscale(0%) saturate(0.92) brightness(0.92); }
 }
 
 @media (max-width: 640px) {
@@ -2346,40 +2250,6 @@ button {
   height: 100%;
   object-fit: cover;
   object-position: center top;
-  filter: grayscale(18%) saturate(0.58) brightness(0.78);
-  transition: filter 650ms var(--ease), transform 650ms var(--ease);
-}
-
-.grouped-gallery__browser::after,
-.grouped-gallery__phone::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 78% 22%, rgba(93, 184, 255, 0.14), transparent 38%),
-    linear-gradient(135deg, rgba(2, 20, 44, 0.6), rgba(2, 20, 44, 0.22));
-  opacity: 1;
-  transition: opacity 650ms var(--ease);
-}
-
-.grouped-gallery__browser.hover-group:hover img,
-.grouped-gallery__phone.hover-group:hover img {
-  filter: grayscale(0%) saturate(1.04) brightness(1);
-  transform: scale(1.01);
-}
-
-.grouped-gallery__browser.hover-group:hover::after,
-.grouped-gallery__phone.hover-group:hover::after {
-  opacity: 0;
-}
-
-@media (hover: none) {
-  .grouped-gallery__browser::after,
-  .grouped-gallery__phone::after { opacity: 0.42; }
-  .grouped-gallery__browser img,
-  .grouped-gallery__phone img { filter: grayscale(0%) saturate(0.92) brightness(0.92); }
 }
 
 /* Capabilities list — same look as Operia outcomes but in a 2-col grid. */
@@ -2503,4 +2373,174 @@ button {
 @media (min-width: 881px) {
   .mobile-menu,
   .menu-toggle { display: none !important; }
+}
+
+/* =========================================================
+   Lightbox
+   ========================================================= */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(2, 8, 20, 0.92);
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(16px, 4vw, 48px);
+  animation: lightbox-in 220ms var(--ease);
+}
+
+@keyframes lightbox-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.lightbox__stage {
+  position: relative;
+  max-width: 1200px;
+  max-height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox__figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  animation: lightbox-image-in 320ms var(--ease);
+  max-height: 86vh;
+}
+
+@keyframes lightbox-image-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.985); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.lightbox__image {
+  display: block;
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.lightbox__caption {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(247, 243, 234, 0.6);
+  text-align: center;
+  max-width: 60ch;
+  margin: 0;
+}
+
+/* Controls (close, prev, next, counter) all share the same chip aesthetic. */
+.lightbox__close,
+.lightbox__nav,
+.lightbox__counter {
+  position: absolute;
+  background: rgba(247, 243, 234, 0.06);
+  color: var(--ivory);
+  border: 1px solid rgba(247, 243, 234, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.2s var(--ease), border-color 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.lightbox__close,
+.lightbox__nav {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lightbox__close:hover,
+.lightbox__nav:hover {
+  background: rgba(247, 243, 234, 0.14);
+  border-color: rgba(247, 243, 234, 0.32);
+}
+
+.lightbox__close:active,
+.lightbox__nav:active {
+  transform: scale(0.96);
+}
+
+.lightbox__close {
+  top: clamp(14px, 2.4vw, 28px);
+  right: clamp(14px, 2.4vw, 28px);
+}
+
+.lightbox__nav {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox__nav--prev { left: clamp(10px, 2.4vw, 28px); }
+.lightbox__nav--next { right: clamp(10px, 2.4vw, 28px); }
+
+.lightbox__nav:hover {
+  transform: translateY(-50%) scale(1.03);
+}
+
+.lightbox__nav:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+.lightbox__counter {
+  bottom: clamp(14px, 2.4vw, 32px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  font-feature-settings: 'tnum';
+  font-variant-numeric: tabular-nums;
+  color: rgba(247, 243, 234, 0.78);
+}
+
+/* Gallery items must look clickable. */
+.lightbox-trigger {
+  cursor: zoom-in;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+
+.lightbox-trigger:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+  border-radius: inherit;
+}
+
+@media (max-width: 640px) {
+  .lightbox__nav { width: 44px; height: 44px; }
+  .lightbox__caption { font-size: 0.72rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox,
+  .lightbox__figure { animation: none; }
 }

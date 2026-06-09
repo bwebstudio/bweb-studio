@@ -1,8 +1,9 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useLanguage } from '../hooks/useLanguage.jsx';
 import { useReveal } from '../hooks/useReveal.js';
 import { useRoute, navLink } from '../hooks/useRoute.jsx';
 import TintedImage from './TintedImage.jsx';
+import Lightbox from './Lightbox.jsx';
 import { caseGoldenbookGo, IMAGES } from '../content/caseGoldenbookGo.js';
 
 function Reveal({ children, delay = 0, className = '' }) {
@@ -40,9 +41,10 @@ export default function CaseStudyGoldenbookGo() {
   const { lang, t: site } = useLanguage();
   const { navigate } = useRoute();
   const t = caseGoldenbookGo[lang] || caseGoldenbookGo.en;
+  const [openIndex, setOpenIndex] = useState(null);
 
   useEffect(() => {
-    document.title = `Goldenbook Go — ${site.meta.title}`;
+    document.title = `Goldenbook Go, ${site.meta.title}`;
     return () => {
       document.title = site.meta.title;
     };
@@ -133,10 +135,17 @@ export default function CaseStudyGoldenbookGo() {
             <p className="section__intro">{t.gallery.copy}</p>
           </header>
 
-          <div className="gallery hover-group">
+          <div className="gallery">
             {t.gallery.items.map((img, i) => (
               <Reveal key={img.src + i} delay={(i % 3) * 80} className={`gallery__item gallery__item--${img.kind}`}>
-                <TintedImage src={img.src} alt={img.alt} kind={img.kind} loading="lazy" />
+                <button
+                  type="button"
+                  className="lightbox-trigger"
+                  onClick={() => setOpenIndex(i)}
+                  aria-label={img.alt}
+                >
+                  <TintedImage src={img.src} alt={img.alt} kind={img.kind} loading="lazy" />
+                </button>
               </Reveal>
             ))}
           </div>
@@ -165,6 +174,13 @@ export default function CaseStudyGoldenbookGo() {
           </Reveal>
         </div>
       </section>
+
+      <Lightbox
+        images={t.gallery.items}
+        openIndex={openIndex}
+        onClose={() => setOpenIndex(null)}
+        onNavigate={setOpenIndex}
+      />
     </article>
   );
 }

@@ -37,7 +37,7 @@ export default function CaseStudyOperia() {
   const t = caseOperia[lang] || caseOperia.en;
 
   useEffect(() => {
-    document.title = `Operia — ${site.meta.title}`;
+    document.title = `Operia, ${site.meta.title}`;
     return () => {
       document.title = site.meta.title;
     };
@@ -48,7 +48,7 @@ export default function CaseStudyOperia() {
 
   return (
     <article className="case case--operia">
-      {/* HERO — text only, lets the dashboard image below be the visual */}
+      {/* HERO, text only, lets the dashboard image below be the visual */}
       <section className="case-hero case-hero--text">
         <div className="hero__bg" aria-hidden="true">
           <div className="hero__glow hero__glow--a" />
@@ -67,7 +67,7 @@ export default function CaseStudyOperia() {
         </div>
       </section>
 
-      {/* HERO IMAGE — full-width dashboard, edge to edge in the container */}
+      {/* HERO IMAGE, full-width dashboard, edge to edge in the container */}
       <section className="case-hero-image">
         <div className="container">
           <Reveal>
@@ -81,7 +81,7 @@ export default function CaseStudyOperia() {
         </div>
       </section>
 
-      {/* CONTEXT — problem + approach */}
+      {/* CONTEXT, problem + approach */}
       <section className="section section--ivory">
         <div className="container">
           <Reveal>
@@ -98,7 +98,7 @@ export default function CaseStudyOperia() {
         </div>
       </section>
 
-      {/* FEATURE — Performance analytics (big single image) */}
+      {/* FEATURE, Performance analytics (big single image) */}
       {(() => {
         const f = t.features.find((x) => x.id === 'analytics');
         if (!f) return null;
@@ -118,7 +118,7 @@ export default function CaseStudyOperia() {
         );
       })()}
 
-      {/* FEATURE — Mobile experience (two phones side by side) */}
+      {/* FEATURE, Mobile experience (two phones side by side) */}
       {(() => {
         const f = t.features.find((x) => x.id === 'mobile');
         if (!f) return null;

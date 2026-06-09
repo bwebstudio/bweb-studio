@@ -6,10 +6,10 @@ const ALT = {
 };
 
 /**
- * GoldenbookShowcase — image-only composition for the Goldenbook Go card.
+ * GoldenbookShowcase, image-only composition for the Goldenbook Go card.
  * Contains no text, labels or chips: title/description/tags are rendered
  * separately by the surrounding card. The whole composition is one hover
- * block — entering anywhere reveals all screenshots together.
+ * block, entering anywhere reveals all screenshots together.
  */
 export default function GoldenbookShowcase({ priority = false }) {
   const { lang } = useLanguage();

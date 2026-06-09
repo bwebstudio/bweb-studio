@@ -14,18 +14,18 @@ export const caseOperia = {
       eyebrow: 'Case study',
       title: 'Operia',
       kicker: 'Employee operations dashboard for teams and growing businesses.',
-      copy: 'A custom internal platform built by BWEB Studio that brings together time tracking, schedules, absences, team communication, performance analytics and role management — in one clear system.',
+      copy: 'A custom internal platform built by BWEB Studio that brings together time tracking, schedules, absences, team communication, performance analytics and role management, in one clear system.',
     },
     heroImage: {
       src: OPERIA_IMAGES.dashboard,
-      alt: 'Operia — employee operations dashboard',
+      alt: 'Operia, employee operations dashboard',
     },
     context: {
       title: 'The context',
       blocks: [
         {
           label: 'The challenge',
-          copy: 'Growing teams across multiple locations end up coordinating schedules, absences and performance in spreadsheets, chat threads and paper. Information is everywhere — and nowhere.',
+          copy: 'Growing teams across multiple locations end up coordinating schedules, absences and performance in spreadsheets, chat threads and paper. Information is everywhere, and nowhere.',
         },
         {
           label: 'The approach',
@@ -38,17 +38,17 @@ export const caseOperia = {
         id: 'analytics',
         eyebrow: 'Performance analytics',
         title: 'Numbers that stay close to the people behind them.',
-        copy: 'Operia surfaces delays, absences, extra hours and team performance across stores or locations. Every metric is tied to a manager and a context — so the data leads to a conversation, not to a spreadsheet.',
-        image: { src: OPERIA_IMAGES.analytics, alt: 'Operia — performance analytics dashboard' },
+        copy: 'Operia surfaces delays, absences, extra hours and team performance across stores or locations. Every metric is tied to a manager and a context, so the data leads to a conversation, not to a spreadsheet.',
+        image: { src: OPERIA_IMAGES.analytics, alt: 'Operia, performance analytics dashboard' },
       },
       {
         id: 'mobile',
         eyebrow: 'Mobile experience',
         title: 'Operations that work where the team works.',
-        copy: 'Employees and managers handle shifts, absences, team permissions and day-to-day operations from anywhere — with the same clarity as the desktop dashboard. The mobile experience is treated as a first-class product, not a fallback.',
+        copy: 'Employees and managers handle shifts, absences, team permissions and day-to-day operations from anywhere, with the same clarity as the desktop dashboard. The mobile experience is treated as a first-class product, not a fallback.',
         images: [
-          { src: OPERIA_IMAGES.mobile, alt: 'Operia — mobile performance' },
-          { src: OPERIA_IMAGES.roles, alt: 'Operia — team roles and permissions' },
+          { src: OPERIA_IMAGES.mobile, alt: 'Operia, mobile performance' },
+          { src: OPERIA_IMAGES.roles, alt: 'Operia, team roles and permissions' },
         ],
       },
     ],
@@ -74,18 +74,18 @@ export const caseOperia = {
       eyebrow: 'Case study',
       title: 'Operia',
       kicker: 'Dashboard de operações para equipas e empresas em crescimento.',
-      copy: 'Uma plataforma interna custom criada pela BWEB Studio que reúne registo horário, horários, ausências, comunicação interna, analytics de desempenho e gestão de permissões — num só sistema claro.',
+      copy: 'Uma plataforma interna custom criada pela BWEB Studio que reúne registo horário, horários, ausências, comunicação interna, analytics de desempenho e gestão de permissões, num só sistema claro.',
     },
     heroImage: {
       src: OPERIA_IMAGES.dashboard,
-      alt: 'Operia — dashboard de operações para equipas',
+      alt: 'Operia, dashboard de operações para equipas',
     },
     context: {
       title: 'O contexto',
       blocks: [
         {
           label: 'O desafio',
-          copy: 'Equipas em crescimento, espalhadas por várias lojas e locais, acabam a coordenar horários, ausências e desempenho entre folhas de cálculo, conversas de chat e papel. A informação está em todo o lado — e em lado nenhum.',
+          copy: 'Equipas em crescimento, espalhadas por várias lojas e locais, acabam a coordenar horários, ausências e desempenho entre folhas de cálculo, conversas de chat e papel. A informação está em todo o lado, e em lado nenhum.',
         },
         {
           label: 'A abordagem',
@@ -98,17 +98,17 @@ export const caseOperia = {
         id: 'analytics',
         eyebrow: 'Analytics de desempenho',
         title: 'Números próximos das pessoas por trás deles.',
-        copy: 'A Operia evidencia atrasos, ausências, horas extra e desempenho por equipa, loja ou localização. Cada métrica está ligada a um gestor e a um contexto — para que os dados levem a uma conversa, não a uma folha de cálculo.',
-        image: { src: OPERIA_IMAGES.analytics, alt: 'Operia — dashboard de analytics de desempenho' },
+        copy: 'A Operia evidencia atrasos, ausências, horas extra e desempenho por equipa, loja ou localização. Cada métrica está ligada a um gestor e a um contexto, para que os dados levem a uma conversa, não a uma folha de cálculo.',
+        image: { src: OPERIA_IMAGES.analytics, alt: 'Operia, dashboard de analytics de desempenho' },
       },
       {
         id: 'mobile',
         eyebrow: 'Experiência mobile',
         title: 'Operações que funcionam onde a equipa trabalha.',
-        copy: 'Colaboradores e gestores tratam de turnos, ausências, permissões e operações diárias a partir de qualquer lugar — com a mesma clareza do dashboard desktop. A experiência mobile é tratada como produto principal, não como fallback.',
+        copy: 'Colaboradores e gestores tratam de turnos, ausências, permissões e operações diárias a partir de qualquer lugar, com a mesma clareza do dashboard desktop. A experiência mobile é tratada como produto principal, não como fallback.',
         images: [
-          { src: OPERIA_IMAGES.mobile, alt: 'Operia — desempenho em mobile' },
-          { src: OPERIA_IMAGES.roles, alt: 'Operia — equipa e permissões em mobile' },
+          { src: OPERIA_IMAGES.mobile, alt: 'Operia, desempenho em mobile' },
+          { src: OPERIA_IMAGES.roles, alt: 'Operia, equipa e permissões em mobile' },
         ],
       },
     ],

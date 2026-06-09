@@ -1,7 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useLanguage } from '../hooks/useLanguage.jsx';
 import { useReveal } from '../hooks/useReveal.js';
 import { useRoute, navLink } from '../hooks/useRoute.jsx';
+import Lightbox from './Lightbox.jsx';
 
 function Reveal({ children, className = '', delay = 0 }) {
   const { ref, visible } = useReveal();
@@ -16,22 +17,16 @@ function Reveal({ children, className = '', delay = 0 }) {
   );
 }
 
-function BigShot({ src, alt, eager = false, className = '' }) {
-  return (
-    <figure className={`op-shot hover-group ${className}`}>
-      <img
-        src={src}
-        alt={alt}
-        loading={eager ? 'eager' : 'lazy'}
-        decoding="async"
-      />
-    </figure>
-  );
-}
-
-function ExampleBlock({ example, eager = false }) {
+function ExampleBlock({ example, eager = false, onOpen }) {
   const browsers = (example.gallery || []).filter((g) => g.kind !== 'phone');
   const phones = (example.gallery || []).filter((g) => g.kind === 'phone');
+  // Lightbox sees: hero first, then browsers (in shown order), then phones.
+  const lightboxImages = [
+    { src: example.hero.src, alt: example.hero.alt },
+    ...browsers.map((g) => ({ src: g.src, alt: g.alt })),
+    ...phones.map((g) => ({ src: g.src, alt: g.alt })),
+  ];
+  const handleOpen = (idx) => onOpen(lightboxImages, idx);
 
   return (
     <article className="grouped-example">
@@ -41,16 +36,29 @@ function ExampleBlock({ example, eager = false }) {
         <p className="grouped-example__copy">{example.copy}</p>
       </Reveal>
       <Reveal delay={120}>
-        <BigShot src={example.hero.src} alt={example.hero.alt} eager={eager} />
+        <button
+          type="button"
+          className="lightbox-trigger op-shot op-shot--hero"
+          onClick={() => handleOpen(0)}
+          aria-label={example.hero.alt}
+        >
+          <img src={example.hero.src} alt={example.hero.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+        </button>
       </Reveal>
 
       {browsers.length > 0 && (
         <Reveal delay={160}>
           <div className={`grouped-gallery__browsers grouped-gallery__browsers--${browsers.length}`}>
-            {browsers.map((img) => (
-              <figure key={img.src} className="grouped-gallery__browser hover-group">
+            {browsers.map((img, idx) => (
+              <button
+                type="button"
+                key={img.src}
+                className="lightbox-trigger grouped-gallery__browser"
+                onClick={() => handleOpen(1 + idx)}
+                aria-label={img.alt}
+              >
                 <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
-              </figure>
+              </button>
             ))}
           </div>
         </Reveal>
@@ -59,10 +67,16 @@ function ExampleBlock({ example, eager = false }) {
       {phones.length > 0 && (
         <Reveal delay={200}>
           <div className="grouped-gallery__phones">
-            {phones.map((img) => (
-              <figure key={img.src} className="grouped-gallery__phone hover-group">
+            {phones.map((img, idx) => (
+              <button
+                type="button"
+                key={img.src}
+                className="lightbox-trigger grouped-gallery__phone"
+                onClick={() => handleOpen(1 + browsers.length + idx)}
+                aria-label={img.alt}
+              >
                 <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
-              </figure>
+              </button>
             ))}
           </div>
         </Reveal>
@@ -72,7 +86,7 @@ function ExampleBlock({ example, eager = false }) {
 }
 
 /**
- * CaseStudyGroup — shared layout for category/grouped case pages
+ * CaseStudyGroup, shared layout for category/grouped case pages
  * (Boutique Websites, Creative & Editorial Platforms). Accepts a bilingual
  * content object via `dataByLang` keyed by language code.
  */
@@ -80,9 +94,10 @@ export default function CaseStudyGroup({ dataByLang, titlePrefix }) {
   const { lang, t: site } = useLanguage();
   const { navigate } = useRoute();
   const t = dataByLang[lang] || dataByLang.en;
+  const [lightbox, setLightbox] = useState(null);
 
   useEffect(() => {
-    document.title = `${titlePrefix} — ${site.meta.title}`;
+    document.title = `${titlePrefix}, ${site.meta.title}`;
     return () => {
       document.title = site.meta.title;
     };
@@ -91,9 +106,11 @@ export default function CaseStudyGroup({ dataByLang, titlePrefix }) {
   const homeLink = navLink(navigate, '/');
   const contactLink = navLink(navigate, '/#contact');
 
+  const handleOpen = (images, openIndex) => setLightbox({ images, openIndex });
+
   return (
     <article className="case">
-      {/* HERO — text only */}
+      {/* HERO, text only */}
       <section className="case-hero case-hero--text">
         <div className="hero__bg" aria-hidden="true">
           <div className="hero__glow hero__glow--a" />
@@ -126,7 +143,12 @@ export default function CaseStudyGroup({ dataByLang, titlePrefix }) {
       <section className="section section--navy grouped-examples">
         <div className="container">
           {t.examples.map((example, i) => (
-            <ExampleBlock key={example.id} example={example} eager={i === 0} />
+            <ExampleBlock
+              key={example.id}
+              example={example}
+              eager={i === 0}
+              onOpen={handleOpen}
+            />
           ))}
         </div>
       </section>
@@ -160,6 +182,13 @@ export default function CaseStudyGroup({ dataByLang, titlePrefix }) {
           </Reveal>
         </div>
       </section>
+
+      <Lightbox
+        images={lightbox ? lightbox.images : []}
+        openIndex={lightbox ? lightbox.openIndex : null}
+        onClose={() => setLightbox(null)}
+        onNavigate={(i) => setLightbox((p) => (p ? { ...p, openIndex: i } : null))}
+      />
     </article>
   );
 }

@@ -1,9 +1,9 @@
 export const content = {
   en: {
     meta: {
-      title: 'BWEB Studio — Websites, Apps & Business Tools',
+      title: 'BWEB Studio: Websites, Apps & Business Tools',
       description:
-        'BWEB Studio designs and builds websites, apps, dashboards and business tools for brands and companies in Spain and Portugal.',
+        'BWEB Studio designs and builds websites, apps, dashboards and business tools for brands and companies that want to grow. Boutique digital product studio working internationally.',
       lang: 'en',
     },
     nav: {
@@ -20,9 +20,9 @@ export const content = {
       menuClose: 'Close menu',
     },
     hero: {
-      eyebrow: 'Digital product studio · Spain & Portugal',
+      eyebrow: 'Boutique digital product studio · Working internationally',
       heading: 'Websites, apps and business tools designed to help brands grow.',
-      sub: 'BWEB Studio is a boutique digital studio creating elegant websites, digital products, dashboards and internal tools for brands and companies in Spain and Portugal.',
+      sub: 'BWEB Studio is a boutique digital studio creating elegant websites, digital products, dashboards and internal tools for brands and companies that want to grow, working with teams across Europe and beyond.',
       primaryCta: 'Start a project',
       secondaryCta: 'View selected work',
     },
@@ -65,7 +65,7 @@ export const content = {
           title: 'Goldenbook Go',
           category: 'Premium travel discovery platform',
           description:
-            'A complete digital product for curated travel discovery in Portugal — combining a mobile app, public website, editorial content, recommendation flows, admin dashboards and business monetization tools.',
+            'A complete digital product for curated travel discovery in Portugal, combining a mobile app, public website, editorial content, recommendation flows, admin dashboards and business monetization tools.',
           tags: ['Mobile app', 'Web', 'Dashboard', 'Business portal', 'Recommendations'],
           cta: 'View case study',
         },
@@ -85,7 +85,7 @@ export const content = {
           title: 'Boutique Websites',
           category: 'Brand presence for premium services',
           description:
-            'Elegant, conversion-focused websites for boutique brands, personal brands and premium services — combining visual direction, responsive design, copy structure and clear contact flows.',
+            'Elegant, conversion-focused websites for boutique brands, personal brands and premium services, combining visual direction, responsive design, copy structure and clear contact flows.',
           tags: ['Website', 'Brand', 'UX/UI', 'Services', 'Responsive'],
           cta: 'View case study',
         },
@@ -170,7 +170,7 @@ export const content = {
     },
     about: {
       title: 'A studio built by design and development',
-      copy: 'BWEB Studio is led by Romina and Domingos — a developer and a UX/UI designer combining product thinking, visual taste and technical execution. We work with brands, founders and businesses that need more than a template: digital experiences that are elegant, functional and ready to evolve.',
+      copy: 'BWEB Studio is led by Romina and Domingos, a developer and a UX/UI designer combining product thinking, visual taste and technical execution. We work with brands, founders and businesses that need more than a template: digital experiences that are elegant, functional and ready to evolve.',
       bullets: [
         'Based between Spain and Portugal',
         'Working in English, Portuguese and Spanish',
@@ -181,7 +181,7 @@ export const content = {
       title: 'Have a project in mind?',
       copy: 'Tell us what you want to build. We will help you understand the best digital format, scope and next steps.',
       cta: 'Start a project',
-      email: 'hello@bwebstudio.com',
+      email: 'info@bwebstudio.com',
       form: {
         name: 'Name',
         email: 'Email',
@@ -222,9 +222,9 @@ export const content = {
 
   pt: {
     meta: {
-      title: 'BWEB Studio — Websites, Apps & Ferramentas Digitais',
+      title: 'BWEB Studio: Websites, Apps & Ferramentas Digitais',
       description:
-        'A BWEB Studio desenha e constrói websites, apps, dashboards e ferramentas digitais para marcas e empresas em Espanha e Portugal.',
+        'A BWEB Studio desenha e constrói websites, apps, dashboards e ferramentas digitais para marcas e empresas que querem crescer. Estúdio boutique de produto digital a trabalhar internacionalmente.',
       lang: 'pt',
     },
     nav: {
@@ -241,10 +241,10 @@ export const content = {
       menuClose: 'Fechar menu',
     },
     hero: {
-      eyebrow: 'Estúdio de produto digital · Espanha & Portugal',
+      eyebrow: 'Estúdio boutique de produto digital · Trabalhamos internacionalmente',
       heading:
         'Websites, apps e ferramentas digitais desenhadas para ajudar marcas a crescer.',
-      sub: 'A BWEB Studio é um estúdio digital boutique que cria websites elegantes, produtos digitais, dashboards e ferramentas internas para marcas e empresas em Espanha e Portugal.',
+      sub: 'A BWEB Studio é um estúdio digital boutique que cria websites elegantes, produtos digitais, dashboards e ferramentas internas para marcas e empresas que querem crescer, trabalhando com equipas na Europa e além.',
       primaryCta: 'Começar um projeto',
       secondaryCta: 'Ver projetos selecionados',
     },
@@ -287,7 +287,7 @@ export const content = {
           title: 'Goldenbook Go',
           category: 'Plataforma premium de descoberta de viagens',
           description:
-            'Um produto digital completo para descoberta curada em Portugal — combinando app móvel, website público, conteúdo editorial, fluxos de recomendação, dashboards administrativos e ferramentas de monetização para negócios.',
+            'Um produto digital completo para descoberta curada em Portugal, combinando app móvel, website público, conteúdo editorial, fluxos de recomendação, dashboards administrativos e ferramentas de monetização para negócios.',
           tags: ['App móvel', 'Web', 'Dashboard', 'Portal business', 'Recomendações'],
           cta: 'Ver case study',
         },
@@ -307,7 +307,7 @@ export const content = {
           title: 'Websites Boutique',
           category: 'Presença digital para serviços premium',
           description:
-            'Websites elegantes e orientados à conversão para marcas boutique, marcas pessoais e serviços premium — combinando direção visual, design responsivo, estrutura de copy e fluxos de contacto claros.',
+            'Websites elegantes e orientados à conversão para marcas boutique, marcas pessoais e serviços premium, combinando direção visual, design responsivo, estrutura de copy e fluxos de contacto claros.',
           tags: ['Website', 'Marca', 'UX/UI', 'Serviços', 'Responsivo'],
           cta: 'Ver case study',
         },
@@ -391,7 +391,7 @@ export const content = {
     },
     about: {
       title: 'Um estúdio construído entre design e desenvolvimento',
-      copy: 'A BWEB Studio é liderada por Romina e Domingos — uma developer e um designer UX/UI que combinam pensamento de produto, sensibilidade visual e execução técnica. Trabalhamos com marcas, fundadores e empresas que precisam de mais do que um template: experiências digitais elegantes, funcionais e preparadas para evoluir.',
+      copy: 'A BWEB Studio é liderada por Romina e Domingos, uma developer e um designer UX/UI que combinam pensamento de produto, sensibilidade visual e execução técnica. Trabalhamos com marcas, fundadores e empresas que precisam de mais do que um template: experiências digitais elegantes, funcionais e preparadas para evoluir.',
       bullets: [
         'Base entre Espanha e Portugal',
         'Trabalho em inglês, português e espanhol',
@@ -402,7 +402,7 @@ export const content = {
       title: 'Tem um projeto em mente?',
       copy: 'Conte-nos o que quer construir. Ajudamos a entender o melhor formato digital, o âmbito e os próximos passos.',
       cta: 'Começar um projeto',
-      email: 'hello@bwebstudio.com',
+      email: 'info@bwebstudio.com',
       form: {
         name: 'Nome',
         email: 'Email',

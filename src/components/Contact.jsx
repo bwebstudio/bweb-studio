@@ -27,7 +27,7 @@ export default function Contact() {
     e.preventDefault();
     setStatus('sending');
 
-    const subject = `New project enquiry — ${form.name || 'BWEB Studio'}`;
+    const subject = `New project enquiry, ${form.name || 'BWEB Studio'}`;
     const body = [
       `Name: ${form.name}`,
       `Email: ${form.email}`,

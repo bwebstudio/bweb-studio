@@ -7,11 +7,11 @@ const ALT = {
 };
 
 /**
- * OperiaShowcase — image-only composition for the Operia card.
+ * OperiaShowcase, image-only composition for the Operia card.
  * Layered editorial product shot: main analytics screen on the left,
  * a square dashboard "peek" behind it on the right, and one phone screen
  * (roles) floating in the foreground. Same hover-by-block treatment as
- * the Goldenbook showcase — no fake bezels, no white borders.
+ * the Goldenbook showcase, no fake bezels, no white borders.
  */
 export default function OperiaShowcase({ priority = false }) {
   const { lang } = useLanguage();

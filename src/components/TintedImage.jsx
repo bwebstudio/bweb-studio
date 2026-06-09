@@ -1,5 +1,5 @@
 /**
- * TintedImage — wraps a screenshot in a navy-tinted frame that reveals
+ * TintedImage, wraps a screenshot in a navy-tinted frame that reveals
  * full color on hover. Two visual variants:
  *   - kind="browser" → 16/10 landscape, ideal for web/dashboard captures
  *   - kind="phone"   → tall portrait, ideal for app screenshots

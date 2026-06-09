@@ -34,9 +34,9 @@ export const caseGoldenbookGo = {
           title: 'Mobile App',
           copy: 'A refined mobile experience for discovering curated places, receiving contextual recommendations and exploring Portugal through an editorial lens.',
           images: [
-            { src: IMAGES.app1, alt: 'Goldenbook Go mobile app — place detail screen', kind: 'phone' },
-            { src: IMAGES.app2, alt: 'Goldenbook Go mobile app — concierge screen', kind: 'phone' },
-            { src: IMAGES.app3, alt: 'Goldenbook Go mobile app — discovery home screen', kind: 'phone' },
+            { src: IMAGES.app1, alt: 'Goldenbook Go mobile app, place detail screen', kind: 'phone' },
+            { src: IMAGES.app2, alt: 'Goldenbook Go mobile app, concierge screen', kind: 'phone' },
+            { src: IMAGES.app3, alt: 'Goldenbook Go mobile app, discovery home screen', kind: 'phone' },
           ],
         },
         {
@@ -44,8 +44,8 @@ export const caseGoldenbookGo = {
           title: 'Public Web',
           copy: 'A public web experience designed to communicate the brand, showcase destinations and convert visitors into app users.',
           images: [
-            { src: IMAGES.web1, alt: 'Goldenbook Go public website — hero', kind: 'browser' },
-            { src: IMAGES.web2, alt: 'Goldenbook Go public website — discovery section', kind: 'browser' },
+            { src: IMAGES.web1, alt: 'Goldenbook Go public website, hero', kind: 'browser' },
+            { src: IMAGES.web2, alt: 'Goldenbook Go public website, discovery section', kind: 'browser' },
           ],
         },
         {
@@ -53,8 +53,8 @@ export const caseGoldenbookGo = {
           title: 'Internal Dashboard',
           copy: 'An internal dashboard for managing places, categories, editorial content, analytics and operational workflows.',
           images: [
-            { src: IMAGES.dash1, alt: 'Goldenbook Go admin dashboard — places listing', kind: 'browser' },
-            { src: IMAGES.dash2, alt: 'Goldenbook Go admin dashboard — analytics', kind: 'browser' },
+            { src: IMAGES.dash1, alt: 'Goldenbook Go admin dashboard, places listing', kind: 'browser' },
+            { src: IMAGES.dash2, alt: 'Goldenbook Go admin dashboard, analytics', kind: 'browser' },
           ],
         },
         {
@@ -62,8 +62,8 @@ export const caseGoldenbookGo = {
           title: 'Business Portal',
           copy: 'A business-facing portal where venues can understand their presence, performance and promotion opportunities.',
           images: [
-            { src: IMAGES.biz1, alt: 'Goldenbook Go business portal — overview', kind: 'browser' },
-            { src: IMAGES.biz2, alt: 'Goldenbook Go business portal — promote / placements', kind: 'browser' },
+            { src: IMAGES.biz1, alt: 'Goldenbook Go business portal, overview', kind: 'browser' },
+            { src: IMAGES.biz2, alt: 'Goldenbook Go business portal, promote / placements', kind: 'browser' },
           ],
         },
       ],
@@ -88,20 +88,20 @@ export const caseGoldenbookGo = {
       copy: 'A closer look at the product ecosystem.',
       // Phones first (one symmetric row), then landscapes in pairs.
       items: [
-        { src: IMAGES.app3, alt: 'Mobile app — discovery home', kind: 'phone' },
-        { src: IMAGES.app1, alt: 'Mobile app — place detail', kind: 'phone' },
-        { src: IMAGES.app2, alt: 'Mobile app — concierge', kind: 'phone' },
-        { src: IMAGES.web1, alt: 'Public website — hero', kind: 'browser' },
-        { src: IMAGES.web2, alt: 'Public website — discovery section', kind: 'browser' },
-        { src: IMAGES.dash1, alt: 'Admin dashboard — places listing', kind: 'browser' },
-        { src: IMAGES.dash2, alt: 'Admin dashboard — analytics', kind: 'browser' },
-        { src: IMAGES.biz1, alt: 'Business portal — overview', kind: 'browser' },
-        { src: IMAGES.biz2, alt: 'Business portal — promote / placements', kind: 'browser' },
+        { src: IMAGES.app3, alt: 'Mobile app, discovery home', kind: 'phone' },
+        { src: IMAGES.app1, alt: 'Mobile app, place detail', kind: 'phone' },
+        { src: IMAGES.app2, alt: 'Mobile app, concierge', kind: 'phone' },
+        { src: IMAGES.web1, alt: 'Public website, hero', kind: 'browser' },
+        { src: IMAGES.web2, alt: 'Public website, discovery section', kind: 'browser' },
+        { src: IMAGES.dash1, alt: 'Admin dashboard, places listing', kind: 'browser' },
+        { src: IMAGES.dash2, alt: 'Admin dashboard, analytics', kind: 'browser' },
+        { src: IMAGES.biz1, alt: 'Business portal, overview', kind: 'browser' },
+        { src: IMAGES.biz2, alt: 'Business portal, promote / placements', kind: 'browser' },
       ],
     },
     why: {
       title: 'Why it matters',
-      copy: 'Goldenbook Go demonstrates BWEB Studio’s ability to design and build a complete digital ecosystem — from user-facing experiences to internal operations and business monetization. It shows how brand, product, UX and technology can work together in one coherent platform.',
+      copy: 'Goldenbook Go demonstrates BWEB Studio’s ability to design and build a complete digital ecosystem, from user-facing experiences to internal operations and business monetization. It shows how brand, product, UX and technology can work together in one coherent platform.',
     },
     finalCta: {
       title: 'Have a product like this in mind?',
@@ -131,9 +131,9 @@ export const caseGoldenbookGo = {
           title: 'App Móvel',
           copy: 'Uma experiência móvel refinada para descobrir espaços curados, receber recomendações contextuais e explorar Portugal através de uma visão editorial.',
           images: [
-            { src: IMAGES.app1, alt: 'App Goldenbook Go — detalhe de espaço', kind: 'phone' },
-            { src: IMAGES.app2, alt: 'App Goldenbook Go — concierge', kind: 'phone' },
-            { src: IMAGES.app3, alt: 'App Goldenbook Go — descoberta / home', kind: 'phone' },
+            { src: IMAGES.app1, alt: 'App Goldenbook Go, detalhe de espaço', kind: 'phone' },
+            { src: IMAGES.app2, alt: 'App Goldenbook Go, concierge', kind: 'phone' },
+            { src: IMAGES.app3, alt: 'App Goldenbook Go, descoberta / home', kind: 'phone' },
           ],
         },
         {
@@ -141,8 +141,8 @@ export const caseGoldenbookGo = {
           title: 'Web Pública',
           copy: 'Uma experiência web pública desenhada para comunicar a marca, apresentar destinos e converter visitantes em utilizadores da app.',
           images: [
-            { src: IMAGES.web1, alt: 'Website público Goldenbook Go — hero', kind: 'browser' },
-            { src: IMAGES.web2, alt: 'Website público Goldenbook Go — secção descoberta', kind: 'browser' },
+            { src: IMAGES.web1, alt: 'Website público Goldenbook Go, hero', kind: 'browser' },
+            { src: IMAGES.web2, alt: 'Website público Goldenbook Go, secção descoberta', kind: 'browser' },
           ],
         },
         {
@@ -150,8 +150,8 @@ export const caseGoldenbookGo = {
           title: 'Dashboard Interno',
           copy: 'Um dashboard interno para gerir espaços, categorias, conteúdo editorial, analytics e fluxos operacionais.',
           images: [
-            { src: IMAGES.dash1, alt: 'Dashboard admin — listagem de espaços', kind: 'browser' },
-            { src: IMAGES.dash2, alt: 'Dashboard admin — analytics', kind: 'browser' },
+            { src: IMAGES.dash1, alt: 'Dashboard admin, listagem de espaços', kind: 'browser' },
+            { src: IMAGES.dash2, alt: 'Dashboard admin, analytics', kind: 'browser' },
           ],
         },
         {
@@ -159,8 +159,8 @@ export const caseGoldenbookGo = {
           title: 'Portal Business',
           copy: 'Um portal para negócios onde os espaços podem compreender a sua presença, desempenho e oportunidades de promoção.',
           images: [
-            { src: IMAGES.biz1, alt: 'Portal business — overview', kind: 'browser' },
-            { src: IMAGES.biz2, alt: 'Portal business — promover / colocações', kind: 'browser' },
+            { src: IMAGES.biz1, alt: 'Portal business, overview', kind: 'browser' },
+            { src: IMAGES.biz2, alt: 'Portal business, promover / colocações', kind: 'browser' },
           ],
         },
       ],
@@ -185,20 +185,20 @@ export const caseGoldenbookGo = {
       copy: 'Um olhar mais próximo sobre o ecossistema do produto.',
       // Phones primeiro (linha simétrica), depois landscapes em pares.
       items: [
-        { src: IMAGES.app3, alt: 'App móvel — descoberta / home', kind: 'phone' },
-        { src: IMAGES.app1, alt: 'App móvel — detalhe de espaço', kind: 'phone' },
-        { src: IMAGES.app2, alt: 'App móvel — concierge', kind: 'phone' },
-        { src: IMAGES.web1, alt: 'Website público — hero', kind: 'browser' },
-        { src: IMAGES.web2, alt: 'Website público — secção descoberta', kind: 'browser' },
-        { src: IMAGES.dash1, alt: 'Dashboard admin — listagem de espaços', kind: 'browser' },
-        { src: IMAGES.dash2, alt: 'Dashboard admin — analytics', kind: 'browser' },
-        { src: IMAGES.biz1, alt: 'Portal business — overview', kind: 'browser' },
-        { src: IMAGES.biz2, alt: 'Portal business — promover / colocações', kind: 'browser' },
+        { src: IMAGES.app3, alt: 'App móvel, descoberta / home', kind: 'phone' },
+        { src: IMAGES.app1, alt: 'App móvel, detalhe de espaço', kind: 'phone' },
+        { src: IMAGES.app2, alt: 'App móvel, concierge', kind: 'phone' },
+        { src: IMAGES.web1, alt: 'Website público, hero', kind: 'browser' },
+        { src: IMAGES.web2, alt: 'Website público, secção descoberta', kind: 'browser' },
+        { src: IMAGES.dash1, alt: 'Dashboard admin, listagem de espaços', kind: 'browser' },
+        { src: IMAGES.dash2, alt: 'Dashboard admin, analytics', kind: 'browser' },
+        { src: IMAGES.biz1, alt: 'Portal business, overview', kind: 'browser' },
+        { src: IMAGES.biz2, alt: 'Portal business, promover / colocações', kind: 'browser' },
       ],
     },
     why: {
       title: 'Porque importa',
-      copy: 'A Goldenbook Go demonstra a capacidade da BWEB Studio de desenhar e construir um ecossistema digital completo — desde experiências para utilizadores até operações internas e monetização para negócios. Mostra como marca, produto, UX e tecnologia podem trabalhar juntos numa plataforma coerente.',
+      copy: 'A Goldenbook Go demonstra a capacidade da BWEB Studio de desenhar e construir um ecossistema digital completo, desde experiências para utilizadores até operações internas e monetização para negócios. Mostra como marca, produto, UX e tecnologia podem trabalhar juntos numa plataforma coerente.',
     },
     finalCta: {
       title: 'Tem um produto como este em mente?',

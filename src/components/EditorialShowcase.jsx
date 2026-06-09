@@ -1,12 +1,12 @@
 import { useLanguage } from '../hooks/useLanguage.jsx';
 
 const ALT = {
-  en: 'Editorial digital platforms — EVE Studio and Domingos portfolio',
-  pt: 'Plataformas digitais editoriais — EVE Studio e portfólio Domingos',
+  en: 'Editorial digital platforms, EVE Studio and Domingos portfolio',
+  pt: 'Plataformas digitais editoriais, EVE Studio e portfólio Domingos',
 };
 
 /**
- * EditorialShowcase — image-only composition for the Creative & Editorial
+ * EditorialShowcase, image-only composition for the Creative & Editorial
  * Platforms card. EVE Studio leads (work grid as main + mobile about as
  * foreground phone); Domingos portfolio sits in the back as a darker
  * editorial peek. Same hover-by-block treatment as the other showcases.

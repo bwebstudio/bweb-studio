@@ -18,18 +18,38 @@ export function RouteProvider({ children }) {
 
   const navigate = useCallback((to, { replace = false } = {}) => {
     if (typeof window === 'undefined') return;
-    if (to === window.location.pathname) {
-      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
-      return;
-    }
-    if (replace) {
+    // Split pathname and hash so we can do clean route matching + smooth
+    // scroll to a section without breaking the routing key.
+    const hashIdx = to.indexOf('#');
+    const pathname = (hashIdx >= 0 ? to.slice(0, hashIdx) : to) || '/';
+    const hash = hashIdx >= 0 ? to.slice(hashIdx + 1) : '';
+    const samePathname = pathname === window.location.pathname;
+
+    if (samePathname) {
+      // Same page: keep the URL hash in sync but don't re-render.
+      if (hash) window.history.replaceState({}, '', to);
+    } else if (replace) {
       window.history.replaceState({}, '', to);
     } else {
       window.history.pushState({}, '', to);
     }
-    setPath(to);
-    // Always reset scroll on route change.
-    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    setPath(pathname);
+
+    const scrollToTarget = () => {
+      if (hash) {
+        const el = document.getElementById(hash);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    };
+
+    // If we navigated to a new page, the target section won't exist until
+    // after the next render. Wait one frame.
+    if (samePathname) scrollToTarget();
+    else requestAnimationFrame(scrollToTarget);
   }, []);
 
   const value = useMemo(() => ({ path, navigate }), [path, navigate]);
